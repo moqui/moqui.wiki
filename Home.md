@@ -1,1 +1,1 @@
-Welcome to the moqui wiki!
+Welcome to the Moqui Framework wiki!
