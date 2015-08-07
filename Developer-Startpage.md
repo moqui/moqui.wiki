@@ -1,18 +1,18 @@
-# Developers Good Practice
+Developers Good Practice
 
-## Eclipse-Moqui
-
-
-
-## IntelliJIDEA-Moqui
+ Eclipse-Moqui
 
 
 
-## git-Moqui
+ IntelliJIDEA-Moqui
 
 
 
-## github-Moqui
+ git-Moqui
+
+
+
+ github-Moqui
 
 
 
