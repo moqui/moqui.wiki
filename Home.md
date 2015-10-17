@@ -1,4 +1,4 @@
-# Welcome to the Moqui Framework wiki!
+Welcome to the Moqui Framework wiki!
 
 ## Moqui Framework
 
