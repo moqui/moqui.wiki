@@ -1,3 +1,13 @@
-# Developers Tips
+# Developers Start Page
 
-# Documentation on Moquis' XSD
+##  Eclipse-Moqui
+
+
+##  IntelliJIDEA-Moqui
+
+
+## git-Moqui
+
+
+## github-Moqui
+
