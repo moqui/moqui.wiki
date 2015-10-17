@@ -1,21 +1,38 @@
-Welcome to the Moqui Framework wiki!
+# Welcome to the Moqui Framework wiki!
 
-Welcome to Moqui Framework
+## Moqui Framework
 
+### Installation
 For details about running and deploying Moqui see:
 
-http://www.moqui.org/framework/docs/RunDeploy.html
+<http://www.moqui.org/framework/docs/RunDeploy.html>
 
 For information about the current and near future status of Moqui Framework see the ReleaseNotes.txt file.
 
+### Features documentation
 For an overview of features see:
 
-http://www.moqui.org/framework/docs/features.html
+<http://www.moqui.org/framework/docs/features.html>
 
+### Tutorial
 Get started with Moqui development quickly using the Tutorial at:
 
-http://www.moqui.org/framework/docs/Tutorial.html
+<http://www.moqui.org/framework/docs/Tutorial.html>
 
+### Book
 For comprehensive documentation of Moqui Framework and an overview of Mantle Business Artifacts download the PDF of the Making Apps with Moqui book:
 
-http://www.moqui.org/MakingAppsWithMoqui-1.0.pdf
+<http://www.moqui.org/MakingAppsWithMoqui-1.0.pdf>
+
+
+### Moqui XSD Documentation
+The Moqui's XSD are transformed into human friendly html documents for easier references, you can find it in: 
+
+<https://github.com/donniexyz/moqui-docs/tree/master/moqui-xsd-doc>
+
+
+### Additional Moqui/Mantle documentation
+A github repository has been created for your enjoyment. And hey, you can contribute too.
+
+<https://github.com/donniexyz/moqui-docs>
+
