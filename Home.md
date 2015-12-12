@@ -28,14 +28,11 @@ For comprehensive documentation of Moqui Framework and an overview of Mantle Bus
 ### Moqui XSD Documentation
 The Moqui's XSD are transformed into human friendly documents for easier references, you can find it in: 
 
-<http://www.moqui.org/xsd/docs/email-eca-1.3.pdf>
-<http://www.moqui.org/xsd/docs/entity-definition-1.3.pdf>
-<http://www.moqui.org/xsd/docs/entity-eca-1.3.pdf>
-<http://www.moqui.org/xsd/docs/moqui-conf-1.3.pdf>
-<http://www.moqui.org/xsd/docs/service-definition-1.3.pdf>
-<http://www.moqui.org/xsd/docs/service-eca-1.3.pdf>
-<http://www.moqui.org/xsd/docs/xml-actions-1.3.pdf>
-<http://www.moqui.org/xsd/docs/xml-form-1.3.pdf>
-<http://www.moqui.org/xsd/docs/xml-screen-1.3.pdf>
-
-
+* [entity-definition-1.3.pdf]     (http://www.moqui.org/xsd/docs/entity-definition-1.3.pdf)
+* [entity-eca-1.3.pdf]            (http://www.moqui.org/xsd/docs/entity-eca-1.3.pdf)
+* [moqui-conf-1.3.pdf]            (http://www.moqui.org/xsd/docs/moqui-conf-1.3.pdf)
+* [service-definition-1.3.pdf]    (http://www.moqui.org/xsd/docs/service-definition-1.3.pdf)
+* [service-eca-1.3.pdf]           (http://www.moqui.org/xsd/docs/service-eca-1.3.pdf)
+* [xml-actions-1.3.pdf]           (http://www.moqui.org/xsd/docs/xml-actions-1.3.pdf)
+* [xml-form-1.3.pdf]              (http://www.moqui.org/xsd/docs/xml-form-1.3.pdf)
+* [xml-screen-1.3.pdf]            (http://www.moqui.org/xsd/docs/xml-screen-1.3.pdf)
