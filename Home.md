@@ -26,13 +26,16 @@ For comprehensive documentation of Moqui Framework and an overview of Mantle Bus
 
 
 ### Moqui XSD Documentation
-The Moqui's XSD are transformed into human friendly html documents for easier references, you can find it in: 
+The Moqui's XSD are transformed into human friendly documents for easier references, you can find it in: 
 
-<https://github.com/donniexyz/moqui-docs/tree/master/moqui-xsd-doc>
+<http://www.moqui.org/xsd/docs/email-eca-1.3.pdf>
+<http://www.moqui.org/xsd/docs/entity-definition-1.3.pdf>
+<http://www.moqui.org/xsd/docs/entity-eca-1.3.pdf>
+<http://www.moqui.org/xsd/docs/moqui-conf-1.3.pdf>
+<http://www.moqui.org/xsd/docs/service-definition-1.3.pdf>
+<http://www.moqui.org/xsd/docs/service-eca-1.3.pdf>
+<http://www.moqui.org/xsd/docs/xml-actions-1.3.pdf>
+<http://www.moqui.org/xsd/docs/xml-form-1.3.pdf>
+<http://www.moqui.org/xsd/docs/xml-screen-1.3.pdf>
 
-
-### Additional Moqui/Mantle documentation
-A github repository has been created for your enjoyment. And hey, you can contribute too.
-
-<https://github.com/donniexyz/moqui-docs>
 
